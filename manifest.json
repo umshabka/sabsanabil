@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-31T00:00:00Z",
+  "sources": [
+    {
+      "id": "tanzil-text",
+      "enabled": true
+    },
+    {
+      "id": "kfgqpc-font",
+      "enabled": true
+    },
+    {
+      "id": "kfgqpc-audio",
+      "enabled": true
+    },
+    {
+      "id": "qul-layout",
+      "enabled": true
+    },
+    {
+      "id": "quranpedia-pages",
+      "enabled": true
+    },
+    {
+      "id": "mp3quran-audio",
+      "enabled": true
+    },
+    {
+      "id": "hisn-almuslim",
+      "enabled": true
+    },
+    {
+      "id": "geonames",
+      "enabled": true
+    },
+    {
+      "id": "font-cairo",
+      "enabled": true
+    },
+    {
+      "id": "font-reem-kufi",
+      "enabled": true
+    },
+    {
+      "id": "font-amiri",
+      "enabled": true
+    },
+    {
+      "id": "font-amiri-quran",
+      "enabled": true
+    }
+  ],
+  "packs": []
+}
